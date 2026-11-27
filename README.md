@@ -22,7 +22,7 @@ Create a new Colab notebook and run the following commands in a cell:
 
 ```bash
 # 1. Clone the repository
-!git clone https://github.com/YOUR_GITHUB_USERNAME/industrial_chatbot_project.git
+!git clone https://github.com/sinanp1x/industrial_chatbot_project.git
 %cd industrial_chatbot_project
 
 # 2. Install dependencies
